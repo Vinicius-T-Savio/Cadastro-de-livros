@@ -1,0 +1,12 @@
+--cria o banco, em que terá os dados armazenados
+CREATE DATABASE bibliotecavirtual;
+
+--cria a tabela livros
+CREATE TABLE livros(
+id_livro INT PRIMARY KEY,
+titulo VARCHAR(90) NOT NULL,
+genero VARCHAR(45) NOT NULL,
+autor VARCHAR(90) NOT NULL,
+editora VARCHAR(60) NOT NULL,
+data_compra VARCHAR(20),
+);
